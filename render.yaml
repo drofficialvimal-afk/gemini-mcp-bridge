@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: chatgpt-gemini-mcp
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MCP_AUTH_TOKEN
+        sync: false
+      - key: OPENAI_TEXT_MODEL
+        value: gpt-5.5
+      - key: OPENAI_IMAGE_MODEL
+        value: gpt-image-2.6-flare
+      - key: GEMINI_IMAGE_MODEL
+        value: gemini-2.5-flash-image
