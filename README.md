@@ -1,0 +1,2 @@
+# gemini-mcp-bridge
+Geminigpt
